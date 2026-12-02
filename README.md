@@ -9,7 +9,7 @@ Focused applications, each built to do one job well.
 - **CarRental:** online booking and fleet management for car hire businesses
 - **Airfinder:** flight search and booking for travel agencies and resellers
 - **Image Optimizer:** tune image quality, format and size with a live preview
-- **ClaudeOS:** one dashboard for AI skills, agents and client workspaces
+- **FacykeOS:** one dashboard for AI skills, agents and client workspaces
 
 ## Featured projects
 
