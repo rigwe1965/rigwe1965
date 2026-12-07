@@ -17,7 +17,7 @@ Focused applications, each built to do one job well.
 | --- | --- |
 | [CRM](https://github.com/rigwe1965/CRM) | Sales and support teams, agencies, and any business that lives on customer relationships |
 | [Remote Management](https://github.com/rigwe1965/remotemanagementsystem) | Managed service providers and IT teams responsible for many computers |
-| [ClaudeOS](https://github.com/rigwe1965/claudeOS) | One control center for all your AI work |
+| [FacykeOS](https://github.com/rigwe1965/claudeOS) | One control center for all your AI work |
 
 ## Work with me
 - 🌐 Website: [facyke.com](https://facyke.com)
